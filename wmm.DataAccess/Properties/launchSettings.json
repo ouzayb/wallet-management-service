@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "wmm.DataAccess": {
+      "commandName": "Project"
+    },
+    "Docker": {
+      "commandName": "Docker"
+    }
+  }
+}

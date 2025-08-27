@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "d3+tMPnjRrCR3g+0VlIU+2cBYTyQt9K/PQ8VNyZcd4w=",
+  "Source": "WalletManagementMicroservice",
+  "BasePath": "_content/WalletManagementMicroservice",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,17 @@
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\bin\Debug\net8.0\wmm.DataAccess.deps.json
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\bin\Debug\net8.0\wmm.DataAccess.dll
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\bin\Debug\net8.0\wmm.DataAccess.pdb
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\bin\Debug\net8.0\wmm.Models.dll
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\bin\Debug\net8.0\wmm.Models.pdb
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\obj\Debug\net8.0\wmm.DataAccess.csproj.AssemblyReference.cache
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\obj\Debug\net8.0\wmm.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\obj\Debug\net8.0\wmm.DataAccess.AssemblyInfoInputs.cache
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\obj\Debug\net8.0\wmm.DataAccess.AssemblyInfo.cs
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\obj\Debug\net8.0\wmm.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\obj\Debug\net8.0\wmm.DataAccess.csproj.CopyComplete
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\obj\Debug\net8.0\wmm.DataAccess.dll
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\obj\Debug\net8.0\refint\wmm.DataAccess.dll
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\obj\Debug\net8.0\wmm.DataAccess.pdb
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\obj\Debug\net8.0\ref\wmm.DataAccess.dll
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\bin\Debug\net8.0\wmm.DataAccess.runtimeconfig.json
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.DataAccess\obj\Debug\net8.0\wmm.DataAccess.genruntimeconfig.cache

@@ -1,0 +1,284 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36AE2279-5C89-49ED-9F23-F9C36092761B}|WalletManagementMicroservice\\WalletManagementMicroservice.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\walletmanagementmicroservice\\controllers\\walletcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36AE2279-5C89-49ED-9F23-F9C36092761B}|WalletManagementMicroservice\\WalletManagementMicroservice.csproj|solutionrelative:walletmanagementmicroservice\\controllers\\walletcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\wmm.dataaccess\\repositories\\walletrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|solutionrelative:wmm.dataaccess\\repositories\\walletrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AE2279-5C89-49ED-9F23-F9C36092761B}|WalletManagementMicroservice\\WalletManagementMicroservice.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\walletmanagementmicroservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36AE2279-5C89-49ED-9F23-F9C36092761B}|WalletManagementMicroservice\\WalletManagementMicroservice.csproj|solutionrelative:walletmanagementmicroservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\wmm.dataaccess\\repositories\\cachedrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|solutionrelative:wmm.dataaccess\\repositories\\cachedrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\wmm.dataaccess\\repositories\\irepositories\\iwalletrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|solutionrelative:wmm.dataaccess\\repositories\\irepositories\\iwalletrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5262CED1-F665-4FFE-8484-06797A2A5976}|wmm.Models\\wmm.Models.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\wmm.models\\dto\\generateaddressrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5262CED1-F665-4FFE-8484-06797A2A5976}|wmm.Models\\wmm.Models.csproj|solutionrelative:wmm.models\\dto\\generateaddressrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AE2279-5C89-49ED-9F23-F9C36092761B}|WalletManagementMicroservice\\WalletManagementMicroservice.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\walletmanagementmicroservice\\singleton\\staticdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36AE2279-5C89-49ED-9F23-F9C36092761B}|WalletManagementMicroservice\\WalletManagementMicroservice.csproj|solutionrelative:walletmanagementmicroservice\\singleton\\staticdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\wmm.dataaccess\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|solutionrelative:wmm.dataaccess\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\wmm.dataaccess\\repositories\\irepositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|solutionrelative:wmm.dataaccess\\repositories\\irepositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\wmm.dataaccess\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|solutionrelative:wmm.dataaccess\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\wmm.dataaccess\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BA0EBDB-2184-43A5-9FDD-83B6A58EA084}|wmm.DataAccess\\wmm.DataAccess.csproj|solutionrelative:wmm.dataaccess\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AE2279-5C89-49ED-9F23-F9C36092761B}|WalletManagementMicroservice\\WalletManagementMicroservice.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\walletmanagementmicroservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{36AE2279-5C89-49ED-9F23-F9C36092761B}|WalletManagementMicroservice\\WalletManagementMicroservice.csproj|solutionrelative:walletmanagementmicroservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5262CED1-F665-4FFE-8484-06797A2A5976}|wmm.Models\\wmm.Models.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\wmm.models\\wallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5262CED1-F665-4FFE-8484-06797A2A5976}|wmm.Models\\wmm.Models.csproj|solutionrelative:wmm.models\\wallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36AE2279-5C89-49ED-9F23-F9C36092761B}|WalletManagementMicroservice\\WalletManagementMicroservice.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\walletmanagementmicroservice\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{36AE2279-5C89-49ED-9F23-F9C36092761B}|WalletManagementMicroservice\\WalletManagementMicroservice.csproj|solutionrelative:walletmanagementmicroservice\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5262CED1-F665-4FFE-8484-06797A2A5976}|wmm.Models\\wmm.Models.csproj|c:\\users\\uysm3\\desktop\\wallet management microservice\\wmm.models\\cachable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5262CED1-F665-4FFE-8484-06797A2A5976}|wmm.Models\\wmm.Models.csproj|solutionrelative:wmm.models\\cachable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 230,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WalletController.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\WalletManagementMicroservice\\Controllers\\WalletController.cs",
+              "RelativeDocumentMoniker": "WalletManagementMicroservice\\Controllers\\WalletController.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\WalletManagementMicroservice\\Controllers\\WalletController.cs",
+              "RelativeToolTip": "WalletManagementMicroservice\\Controllers\\WalletController.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAcwDUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T10:16:58.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cachable.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.Models\\Cachable.cs",
+              "RelativeDocumentMoniker": "wmm.Models\\Cachable.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.Models\\Cachable.cs",
+              "RelativeToolTip": "wmm.Models\\Cachable.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T09:21:24.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Wallet.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.Models\\Wallet.cs",
+              "RelativeDocumentMoniker": "wmm.Models\\Wallet.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.Models\\Wallet.cs",
+              "RelativeToolTip": "wmm.Models\\Wallet.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA8AAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T15:17:59.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "wmm.DataAccess\\Data\\DataContext.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\Data\\DataContext.cs",
+              "RelativeToolTip": "wmm.DataAccess\\Data\\DataContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T11:02:32.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "wmm.DataAccess\\UnitOfWork\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeToolTip": "wmm.DataAccess\\UnitOfWork\\UnitOfWork.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAB9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T10:13:55.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CachedRepository.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\Repositories\\CachedRepository.cs",
+              "RelativeDocumentMoniker": "wmm.DataAccess\\Repositories\\CachedRepository.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\Repositories\\CachedRepository.cs",
+              "RelativeToolTip": "wmm.DataAccess\\Repositories\\CachedRepository.cs",
+              "ViewState": "AQIAAGQAAAAAAAAAAAAuwKkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T10:07:24.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\Repositories\\IRepositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "wmm.DataAccess\\Repositories\\IRepositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\Repositories\\IRepositories\\IRepository.cs",
+              "RelativeToolTip": "wmm.DataAccess\\Repositories\\IRepositories\\IRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwBMAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T13:26:34.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\WalletManagementMicroservice\\Program.cs",
+              "RelativeDocumentMoniker": "WalletManagementMicroservice\\Program.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\WalletManagementMicroservice\\Program.cs",
+              "RelativeToolTip": "WalletManagementMicroservice\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T07:36:48.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "wmm.DataAccess\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\Repositories\\Repository.cs",
+              "RelativeToolTip": "wmm.DataAccess\\Repositories\\Repository.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAA9wHMAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T15:51:36.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\WalletManagementMicroservice\\Dockerfile",
+              "RelativeDocumentMoniker": "WalletManagementMicroservice\\Dockerfile",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\WalletManagementMicroservice\\Dockerfile",
+              "RelativeToolTip": "WalletManagementMicroservice\\Dockerfile",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-26T11:45:01.703Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 244,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WalletRepository.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\Repositories\\WalletRepository.cs",
+              "RelativeDocumentMoniker": "wmm.DataAccess\\Repositories\\WalletRepository.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\Repositories\\WalletRepository.cs",
+              "RelativeToolTip": "wmm.DataAccess\\Repositories\\WalletRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAUwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T15:50:57.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\WalletManagementMicroservice\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WalletManagementMicroservice\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\WalletManagementMicroservice\\appsettings.Development.json",
+              "RelativeToolTip": "WalletManagementMicroservice\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-26T11:35:53.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GenerateAddressRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.Models\\DTO\\GenerateAddressRequestDTO.cs",
+              "RelativeDocumentMoniker": "wmm.Models\\DTO\\GenerateAddressRequestDTO.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.Models\\DTO\\GenerateAddressRequestDTO.cs",
+              "RelativeToolTip": "wmm.Models\\DTO\\GenerateAddressRequestDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAACKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T10:21:00.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StaticData.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\WalletManagementMicroservice\\Singleton\\StaticData.cs",
+              "RelativeDocumentMoniker": "WalletManagementMicroservice\\Singleton\\StaticData.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\WalletManagementMicroservice\\Singleton\\StaticData.cs",
+              "RelativeToolTip": "WalletManagementMicroservice\\Singleton\\StaticData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T07:40:45.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IWalletRepository.cs",
+              "DocumentMoniker": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\Repositories\\IRepositories\\IWalletRepository.cs",
+              "RelativeDocumentMoniker": "wmm.DataAccess\\Repositories\\IRepositories\\IWalletRepository.cs",
+              "ToolTip": "C:\\Users\\UYSM3\\Desktop\\Wallet Management Microservice\\wmm.DataAccess\\Repositories\\IRepositories\\IWalletRepository.cs",
+              "RelativeToolTip": "wmm.DataAccess\\Repositories\\IRepositories\\IWalletRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T10:15:00.813Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

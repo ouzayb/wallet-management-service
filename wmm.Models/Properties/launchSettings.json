@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "wmm.Models": {
+      "commandName": "Project"
+    },
+    "Docker": {
+      "commandName": "Docker"
+    }
+  }
+}

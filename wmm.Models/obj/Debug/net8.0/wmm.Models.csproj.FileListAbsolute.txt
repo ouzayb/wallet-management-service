@@ -1,0 +1,11 @@
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.Models\bin\Debug\net8.0\wmm.Models.deps.json
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.Models\bin\Debug\net8.0\wmm.Models.dll
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.Models\bin\Debug\net8.0\wmm.Models.pdb
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.Models\obj\Debug\net8.0\wmm.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.Models\obj\Debug\net8.0\wmm.Models.AssemblyInfoInputs.cache
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.Models\obj\Debug\net8.0\wmm.Models.AssemblyInfo.cs
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.Models\obj\Debug\net8.0\wmm.Models.csproj.CoreCompileInputs.cache
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.Models\obj\Debug\net8.0\wmm.Models.dll
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.Models\obj\Debug\net8.0\refint\wmm.Models.dll
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.Models\obj\Debug\net8.0\wmm.Models.pdb
+C:\Users\UYSM3\Desktop\Wallet Management Microservice\wmm.Models\obj\Debug\net8.0\ref\wmm.Models.dll
